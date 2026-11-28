@@ -2,7 +2,7 @@
 
 ResumeSMITH is a full-stack web application that helps users create professional resumes using AI-assisted features and modern web technologies. It offers a comprehensive solution for building, customizing, and exporting professional-looking resumes with an intuitive drag-and-drop interface.
 
-## 🚀 Featuresnpm
+## 🚀 Features
 
 - **AI-Powered Content Generation**
   - Auto-generate professional summaries, work experiences, and project descriptions using OpenAI
@@ -184,7 +184,7 @@ src/
 │   │   │   ├── forms/          # Form components for different sections
 │   │   │   └── actions.ts      # Server actions for the editor
 │   │   ├── resumes/            # Resume management pages
-│   │   └── billing/            # Subscription and billing
+│   │   └── billing/            # Billing page (placeholder, not implemented)
 │   └── page.tsx                # Landing page
 ├── components/                 # Reusable components
 │   ├── ui/                     # UI components (buttons, inputs, etc.)
